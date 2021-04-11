@@ -6,7 +6,7 @@
 You draw from your *draw pile* until it is depleted. Drawing occurs at the start of turn and whenever you play a card that instructs you to do so. At the end of your turn your entire hand is discarded.
 
 Pros:
-- You can anticipate what cards you'r likely to get in some situations.
+- You can anticipate what cards you're likely to get in some situations.
 - Decreases RNG. There's a limit to how often you can draw your favorite or your least favorite card.
 
 Cons:
@@ -66,7 +66,7 @@ Cons:
 
 ### Enemy Visibility
 Can you see your opponents hands? What about their draw pile?
-**Pros:** More information and shared information (the situation where no player has "secret knowledge" that other players don't have both tend to increase the depth of strategy.
+**Pros:** More information and shared information (the situation where no player has "secret knowledge" that other players don't have both tend to increase the depth of strategy. It also works when everyone is looking at the same screen (e.g. local multiplayer).
 **Cons:** The game will feel less casual.
 
 
